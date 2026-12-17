@@ -1,16 +1,99 @@
-## Hi there 👋
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
+    <img alt="HuJix — AI Application & Full-Stack Engineer" src="./assets/banner-dark.svg" width="100%" />
+  </picture>
+</div>
 
-<!--
-**hujix/hujix** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<br />
 
-Here are some ideas to get you started:
+<div align="center">
+  <a href="mailto:hu.hjx@foxmail.com">
+    <img src="https://img.shields.io/badge/Email-hu.hjx%40foxmail.com-0284C7?style=flat-square&labelColor=0F172A" alt="Email" />
+  </a>
+  <img src="https://img.shields.io/badge/Location-Chengdu%2C%20China-1E293B?style=flat-square&labelColor=0F172A" alt="Location" />
+  <img src="https://img.shields.io/badge/Focus-AI%20Application%20%26%20Full--Stack-4F46E5?style=flat-square&labelColor=0F172A" alt="Focus" />
+  <img src="https://img.shields.io/badge/Status-Open%20to%20Opportunities-059669?style=flat-square&labelColor=0F172A" alt="Open to Opportunities" />
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### About Me · 关于我
+
+Hi, I'm **HuJix** — an **AI Application & Full-Stack Engineer** (4+ years of full-stack engineering, 2+ years focused on production AI applications) based in Chengdu, China. I specialize in turning non-deterministic LLM capabilities into reliable, observable, commercial-grade web products, spanning multi-stage LLM orchestration, RAG data engineering, Python backends, and modern React / Vue 3 / Nuxt 4 SSR frontends.
+
+你好，我是 **HuJix**，坐标中国成都，**AI 应用开发 / AI 全栈工程师**（4 年+ 全栈研发，近 2 年深耕生产级 AI 应用与 RAG 工程落地）。擅长将大模型能力封装为高可用、可观测的商业级系统，完整覆盖多阶段 LLM 工作流编排、分布式 RAG 数据管道、Python 后端架构与现代 React / Vue 3 / Nuxt 4 全栈交付。
+
+---
+
+### What I Build · 核心工程方向
+
+| Area · 方向 | Engineering Focus · 实践内容 |
+| :--- | :--- |
+| **LLM Workflows & Reliability**<br>大模型工作流与稳定性治理 | Multi-stage LLM orchestration, strict JSON schema constraints & retry pipelines, hallucination guardrails, streaming SSE/WebSocket UX, reasoning latency & token cost control.<br><sub>多阶段 LLM 编排 · 结构化 JSON 强约束与重试 · 防幻觉校验 · 流式交互 · 推理延迟与成本管控</sub> |
+| **RAG Data Engineering**<br>RAG 数据工程与语料治理 | High-concurrency web extraction, anti-bot adaptation, Markdown/document parsing (`trafilatura`), PySpark multi-source ETL pipelines, and corpus quality observability.<br><sub>高并发实时网页抽取 · 动态站点适配 · 多格式正文解析 · PySpark 离线清洗 · 语料漏斗监控</sub> |
+| **Full-Stack Web Delivery**<br>全栈架构与商业化闭环 | End-to-end delivery with Python (`FastAPI` / `Flask`), Node.js/TypeScript, and `React 19` / `React Router v7 (SSR)` / `Next.js` / `Vue 3` / `Nuxt 4`, plus technical SEO, auth, and payment billing.<br><sub>Python / TS 后端 · React 19 SSR / Next.js / Vue 3 / Nuxt 4 · 技术 SEO · 鉴权与订阅支付闭环</sub> |
+| **AI-Native & MCP Tooling**<br>AI-Native 研发与 MCP 实践 | Function Calling / Tool Use, **MCP (Model Context Protocol)** observability servers, custom Agent skills, and automated cross-platform CI/CD release workflows.<br><sub>Tool Use · MCP 协议可观测服务 · 自定义 Agent Skills · 跨平台自动化发布</sub> |
+
+---
+
+### Tech Stack · 技术栈
+
+**AI, LLM & Data Engineering · 大模型与数据工程**
+
+![Python](https://img.shields.io/badge/Python-1E293B?style=flat-square&logo=python&logoColor=3776AB)
+![FastAPI](https://img.shields.io/badge/FastAPI-1E293B?style=flat-square&logo=fastapi&logoColor=009688)
+![Flask](https://img.shields.io/badge/Flask-1E293B?style=flat-square&logo=flask&logoColor=FFFFFF)
+![PySpark](https://img.shields.io/badge/PySpark-1E293B?style=flat-square&logo=apachespark&logoColor=E25A1C)
+![LLM Workflows](https://img.shields.io/badge/LLM_Workflows-1E293B?style=flat-square)
+![RAG Pipelines](https://img.shields.io/badge/RAG_Pipelines-1E293B?style=flat-square)
+![MCP Protocol](https://img.shields.io/badge/MCP_Protocol-1E293B?style=flat-square)
+![FFmpeg](https://img.shields.io/badge/FFmpeg-1E293B?style=flat-square&logo=ffmpeg&logoColor=007808)
+
+**Frontend & Full-Stack · 前端与全栈**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-1E293B?style=flat-square&logo=typescript&logoColor=3178C6)
+![React 19](https://img.shields.io/badge/React_19-1E293B?style=flat-square&logo=react&logoColor=61DAFB)
+![React Router](https://img.shields.io/badge/React_Router_v7-1E293B?style=flat-square&logo=reactrouter&logoColor=CA4245)
+![Next.js](https://img.shields.io/badge/Next.js-1E293B?style=flat-square&logo=nextdotjs&logoColor=FFFFFF)
+![Vue 3](https://img.shields.io/badge/Vue_3-1E293B?style=flat-square&logo=vuedotjs&logoColor=4FC08D)
+![Nuxt 4](https://img.shields.io/badge/Nuxt_4-1E293B?style=flat-square&logo=nuxt&logoColor=00DC82)
+![Node.js](https://img.shields.io/badge/Node.js-1E293B?style=flat-square&logo=nodedotjs&logoColor=5FA04E)
+![Vite](https://img.shields.io/badge/Vite-1E293B?style=flat-square&logo=vite&logoColor=646CFF)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-1E293B?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
+
+**Storage, Infra & Delivery · 数据存储与工程交付**
+
+![MySQL](https://img.shields.io/badge/MySQL-1E293B?style=flat-square&logo=mysql&logoColor=4479A1)
+![Redis](https://img.shields.io/badge/Redis-1E293B?style=flat-square&logo=redis&logoColor=FF4438)
+![MongoDB](https://img.shields.io/badge/MongoDB-1E293B?style=flat-square&logo=mongodb&logoColor=47A248)
+![ClickHouse](https://img.shields.io/badge/ClickHouse-1E293B?style=flat-square&logo=clickhouse&logoColor=FFCC01)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-1E293B?style=flat-square&logo=elasticsearch&logoColor=005571)
+![Docker](https://img.shields.io/badge/Docker-1E293B?style=flat-square&logo=docker&logoColor=2496ED)
+![Puppeteer](https://img.shields.io/badge/Puppeteer-1E293B?style=flat-square&logo=puppeteer&logoColor=40B5A4)
+![Stripe](https://img.shields.io/badge/Stripe-1E293B?style=flat-square&logo=stripe&logoColor=635BFF)
+![Firebase](https://img.shields.io/badge/Firebase-1E293B?style=flat-square&logo=firebase&logoColor=DD2C00)
+
+---
+
+### Featured Projects · 公开项目
+
+| Project · 项目 | Description · 简介 | Stack |
+| :--- | :--- | :--- |
+| [**NuxtShadeKit**](https://github.com/hujix/NuxtShadeKit) | Modern full-stack starter template built with Nuxt 4, Tailwind CSS v4, and shadcn-vue, featuring OAuth authentication, API security, and production-ready architecture.<br><sub>基于 Nuxt 4 + Tailwind CSS v4 + shadcn-vue 的现代全栈工程脚手架，内置 OAuth 认证与接口安全防护。</sub> | `Nuxt 4` `Vue` `Tailwind v4` |
+| [**Coding Notebook**](https://github.com/hujix/hujix.github.io) | Personal engineering knowledge base & technical blog powered by VitePress.<br><sub>基于 VitePress 构建的个人技术笔记与开发知识库。</sub> | `VitePress` `Markdown` `CI/CD` |
+
+> *Most of my recent production AI, RAG, and Agent/MCP projects live in private repositories — open-source tooling and templates are actively on the way.*
+> <sub>近期主力负责的生产级 AI / RAG / MCP 项目位于私有仓库，后续会持续开源通用工程脚手架与工具。</sub>
+
+---
+
+### Connect · 联系交流
+
+Open to discussing **AI Application Engineering**, **LLM / RAG Architecture**, **Full-Stack Systems**, and new opportunities.
+
+欢迎就 **AI 应用工程化**、**LLM / RAG 架构**、**全栈交付** 及工作机会交流联系：
+
+- **Email**: [hu.hjx@foxmail.com](mailto:hu.hjx@foxmail.com)
+- **GitHub**: [@hujix](https://github.com/hujix)
