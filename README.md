@@ -107,11 +107,12 @@ Hi, I'm **HuJix** — an **AI Application & Full-Stack Engineer** (4+ years of f
 
 | Project · 项目 | Description · 简介 | Stack |
 | :--- | :--- | :--- |
+| [**Knower (知客)**](https://github.com/hujix/Knower) | AI-powered search & conversational Q&A engine featuring LLM intent analysis, web RAG synthesis, SSE streaming with abort control, OpenAI/Ollama providers, and Supabase RLS persistence.<br><sub>AI 智能搜索与多轮问答引擎，支持意图识别与查询改写、实时网页 RAG 检索、SSE 流式中断、OpenAI / Ollama 多模型适配及 Supabase 持久化。</sub> | `Nuxt 3` `OpenAI` `Ollama` `Supabase` |
 | [**NuxtShadeKit**](https://github.com/hujix/NuxtShadeKit) | Modern full-stack starter template built with Nuxt 4, Tailwind CSS v4, and shadcn-vue, featuring OAuth authentication, API security, and production-ready architecture.<br><sub>基于 Nuxt 4 + Tailwind CSS v4 + shadcn-vue 的现代全栈工程脚手架，内置 OAuth 认证与接口安全防护。</sub> | `Nuxt 4` `Vue 3` `Tailwind v4` |
 | [**Coding Notebook**](https://github.com/hujix/hujix.github.io) | Personal engineering knowledge base & technical blog powered by VitePress.<br><sub>基于 VitePress 构建的个人技术笔记与开发知识库。</sub> | `VitePress` `Markdown` `CI/CD` |
 
-> *Most of my recent production AI, RAG, and Agent/MCP projects live in private repositories — open-source tooling and templates are actively on the way.*
-> <sub>近期主力负责的生产级 AI / RAG / MCP 项目位于私有仓库，后续会持续开源通用工程脚手架与工具。</sub>
+> *Additional production RAG data engineering & MCP systems live in private repositories — more open-source AI tooling is actively on the way.*
+> <sub>其余生产级 RAG 数据底座与 MCP 项目位于私有仓库，后续会持续开源更多 AI 工程工具。</sub>
 
 ---
 
