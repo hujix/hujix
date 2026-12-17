@@ -99,6 +99,22 @@ Hi, I'm **HuJix** — an **AI Application & Full-Stack Engineer** (4+ years of f
 
 ---
 
+### 🎓 Education & Credentials · 教育背景与资质
+
+**B.Eng. in Software Engineering** · Full-Time Undergraduate (`2018.09 – 2022.07`)  
+<sub>软件工程 · 全日制本科（2018.09 – 2022.07）</sub>
+
+- **Honors · 荣誉奖项**：Top 10% of Major（专业前 10%） · Outstanding Graduation Thesis（优秀毕业设计） · Mathematical Modeling Contest - Provincial（数学建模竞赛 · 省赛）
+- **Certifications & Languages · 资质与语言**：Software Designer - Intermediate（软件设计师 · 中级） · JLPT N2（日语 N2）
+
+![Top 10%](https://img.shields.io/badge/Ranking-Top_10%25-0EA5E9?style=for-the-badge&labelColor=0F172A)
+![Outstanding Thesis](https://img.shields.io/badge/Honor-Outstanding_Thesis-6366F1?style=for-the-badge&labelColor=0F172A)
+![Math Modeling](https://img.shields.io/badge/Math_Modeling-Provincial-8B5CF6?style=for-the-badge&labelColor=0F172A)
+![Software Designer](https://img.shields.io/badge/Cert-Software_Designer-10B981?style=for-the-badge&labelColor=0F172A)
+![JLPT N2](https://img.shields.io/badge/Japanese-JLPT_N2-F59E0B?style=for-the-badge&labelColor=0F172A)
+
+---
+
 ### 📫 Connect · 联系交流
 
 Open to discussing **AI Application Engineering**, **LLM / RAG Architecture**, **Full-Stack Systems**, and new opportunities.
