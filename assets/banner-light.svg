@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="HuJix - AI Application and Full-Stack Engineer">
+  <defs>
+    <linearGradient id="bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="55%" stop-color="#F8FAFC" />
+      <stop offset="100%" stop-color="#F1F5F9" />
+    </linearGradient>
+
+    <radialGradient id="glow-sky-light" cx="76%" cy="16%" r="50%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glow-indigo-light" cx="18%" cy="94%" r="46%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="accent-bar-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7" />
+      <stop offset="50%" stop-color="#4F46E5" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+
+    <pattern id="dot-grid-light" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#94A3B8" opacity="0.28" />
+    </pattern>
+
+    <filter id="card-shadow" x="-6%" y="-6%" width="112%" height="116%">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#0F172A" flood-opacity="0.06" />
+    </filter>
+
+    <clipPath id="frame-clip-light">
+      <rect x="0" y="0" width="1200" height="300" rx="16" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame-clip-light)">
+    <rect width="1200" height="300" fill="url(#bg-light)" />
+    <rect width="1200" height="300" fill="url(#dot-grid-light)" />
+    <rect width="1200" height="300" fill="url(#glow-sky-light)" />
+    <rect width="1200" height="300" fill="url(#glow-indigo-light)" />
+    <rect x="0" y="0" width="1200" height="2.5" fill="url(#accent-bar-light)" opacity="0.9" />
+
+    <!-- Eyebrow Pill -->
+    <rect x="52" y="38" width="286" height="28" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+    <circle cx="70" cy="52" r="4" fill="#10B981" />
+    <text x="84" y="56" fill="#334155" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="0.6">AI APPLICATION · FULL-STACK</text>
+
+    <!-- Main Name with tspan for exact cross-platform spacing -->
+    <text x="52" y="132" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">
+      <tspan fill="#0F172A" font-size="54" font-weight="800" letter-spacing="-1.2">HuJix</tspan>
+      <tspan dx="14" fill="#64748B" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="22" font-weight="400">@hujix</tspan>
+    </text>
+
+    <!-- Bilingual Subtitle -->
+    <text x="52" y="168" fill="#1E293B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="17.5" font-weight="500">Building production LLM workflows, RAG systems &amp; full-stack web apps.</text>
+    <text x="52" y="196" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14.5" font-weight="400">生产级大模型工作流 · RAG 数据工程 · Python / React / Vue / Nuxt 全栈交付</text>
+
+    <!-- Focus Capability Chips -->
+    <g font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="500">
+      <rect x="52" y="226" width="114" height="28" rx="6" fill="#F0F9FF" stroke="#BAE6FD" stroke-width="1" />
+      <text x="109" y="244" text-anchor="middle" fill="#0369A1">LLM Workflows</text>
+
+      <rect x="176" y="226" width="114" height="28" rx="6" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1" />
+      <text x="233" y="244" text-anchor="middle" fill="#4338CA">RAG Pipelines</text>
+
+      <rect x="300" y="226" width="134" height="28" rx="6" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1" />
+      <text x="367" y="244" text-anchor="middle" fill="#047857">Python / FastAPI</text>
+
+      <rect x="444" y="226" width="148" height="28" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" />
+      <text x="518" y="244" text-anchor="middle" fill="#334155">React / Vue / Nuxt</text>
+
+      <rect x="602" y="226" width="108" height="28" rx="6" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1" />
+      <text x="656" y="244" text-anchor="middle" fill="#6D28D9">MCP &amp; Agents</text>
+    </g>
+
+    <!-- Right Column: Minimalist Profile Spec Card -->
+    <rect x="760" y="34" width="392" height="232" rx="12" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1" filter="url(#card-shadow)" />
+
+    <!-- Card Header -->
+    <circle cx="782" cy="54" r="4.5" fill="#CBD5E1" />
+    <circle cx="798" cy="54" r="4.5" fill="#CBD5E1" />
+    <circle cx="814" cy="54" r="4.5" fill="#CBD5E1" />
+    <text x="1132" y="58" text-anchor="end" fill="#64748B" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5">profile.yaml</text>
+    <line x1="760" y1="72" x2="1152" y2="72" stroke="#E2E8F0" stroke-width="1" />
+
+    <!-- Card Content (explicit column x=862 for exact vertical alignment) -->
+    <g font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5">
+      <text x="782" y="102"><tspan fill="#0369A1">role</tspan><tspan fill="#64748B">:</tspan><tspan x="862" fill="#047857">"AI Full-Stack Engineer"</tspan></text>
+      <text x="782" y="128"><tspan fill="#0369A1">ai</tspan><tspan fill="#64748B">:</tspan><tspan x="862" fill="#64748B">[</tspan><tspan fill="#B45309">"LLM"</tspan><tspan fill="#64748B">, </tspan><tspan fill="#B45309">"RAG"</tspan><tspan fill="#64748B">, </tspan><tspan fill="#B45309">"MCP"</tspan><tspan fill="#64748B">]</tspan></text>
+      <text x="782" y="154"><tspan fill="#0369A1">backend</tspan><tspan fill="#64748B">:</tspan><tspan x="862" fill="#64748B">[</tspan><tspan fill="#6D28D9">"Python"</tspan><tspan fill="#64748B">, </tspan><tspan fill="#6D28D9">"FastAPI"</tspan><tspan fill="#64748B">, </tspan><tspan fill="#6D28D9">"Spark"</tspan><tspan fill="#64748B">]</tspan></text>
+      <text x="782" y="180"><tspan fill="#0369A1">frontend</tspan><tspan fill="#64748B">:</tspan><tspan x="862" fill="#64748B">[</tspan><tspan fill="#1D4ED8">"React 19"</tspan><tspan fill="#64748B">, </tspan><tspan fill="#1D4ED8">"Vue 3"</tspan><tspan fill="#64748B">, </tspan><tspan fill="#1D4ED8">"Nuxt 4"</tspan><tspan fill="#64748B">]</tspan></text>
+      <text x="782" y="206"><tspan fill="#0369A1">data</tspan><tspan fill="#64748B">:</tspan><tspan x="862" fill="#64748B">[</tspan><tspan fill="#334155">"Redis"</tspan><tspan fill="#64748B">, </tspan><tspan fill="#334155">"MySQL"</tspan><tspan fill="#64748B">, </tspan><tspan fill="#334155">"CK"</tspan><tspan fill="#64748B">]</tspan></text>
+      <text x="782" y="238"><tspan fill="#0369A1">location</tspan><tspan fill="#64748B">:</tspan><tspan x="862" fill="#059669">"Chengdu, China"</tspan></text>
+    </g>
+
+    <rect x="0.5" y="0.5" width="1199" height="299" rx="15.5" fill="none" stroke="#D0D7DE" stroke-width="1" />
+  </g>
+</svg>
