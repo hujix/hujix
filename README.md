@@ -9,11 +9,9 @@
 <br />
 
 <div align="center">
-  <a href="mailto:hu.hjx@foxmail.com">
-    <img src="https://img.shields.io/badge/Email-hu.hjx%40foxmail.com-0284C7?style=flat-square&labelColor=0F172A" alt="Email" />
-  </a>
-  <img src="https://img.shields.io/badge/Location-Chengdu%2C%20China-1E293B?style=flat-square&labelColor=0F172A" alt="Location" />
-  <img src="https://img.shields.io/badge/Focus-AI%20Application%20%26%20Full--Stack-4F46E5?style=flat-square&labelColor=0F172A" alt="Focus" />
+  <a href="mailto:hu.hjx@foxmail.com"><img src="https://img.shields.io/badge/Email-hu.hjx%40foxmail.com-0284C7?style=flat-square&labelColor=0F172A" alt="Email" /></a>&nbsp;
+  <img src="https://img.shields.io/badge/Location-Chengdu%2C%20China-1E293B?style=flat-square&labelColor=0F172A" alt="Location" />&nbsp;
+  <img src="https://img.shields.io/badge/Focus-AI%20Application%20%26%20Full--Stack-4F46E5?style=flat-square&labelColor=0F172A" alt="Focus" />&nbsp;
   <img src="https://img.shields.io/badge/Status-Open%20to%20Opportunities-059669?style=flat-square&labelColor=0F172A" alt="Open to Opportunities" />
 </div>
 
